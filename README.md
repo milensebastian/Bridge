@@ -21,6 +21,8 @@ npm install
 npm run dev
 ```
 
+`npm run dev` starts both the Vite frontend and the signaling relay in one terminal. Keep this command running while testing; you do not need to run `npm run server` separately for local development.
+
 Open `http://localhost:5173`. Create a connection, copy its pairing link into a second browser window, and confirm the symbols on **both** screens. You can then send text and links, copy received entries, or explicitly read your clipboard. Clipboard access requires browser permission. Optional focus sync is off by default. The layout adapts automatically to the device.
 
 ```sh
